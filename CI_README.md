@@ -1,0 +1,1 @@
+Temporary SUUMITX Windows verification workspace created from ChatGPT. The workflow reconstructs the supplied SUUMITX source snapshot, runs build.cmd on a hosted Windows runner, launches the packaged app in smoke-test mode, and uploads only verified build artifacts.
